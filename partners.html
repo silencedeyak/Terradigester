@@ -1031,7 +1031,7 @@
               <h3>Partner Application</h3>
               <p class="sub">Tell us about yourself and your market. All fields marked <span style="color:var(--primary-light);">*</span> are required.</p>
 
-              <form id="resellerForm" novalidate>
+              <form id="partnerForm" novalidate>
                 <div class="form-row">
                   <div class="form-group">
                     <label for="firstName">First Name <span class="req">*</span></label>
@@ -1173,7 +1173,7 @@
     },{passive:true});
 
     /* Form submit */
-    document.getElementById('resellerForm').addEventListener('submit', function(e){
+    document.getElementById('partnerForm').addEventListener('submit', function(e){
       e.preventDefault();
       const form = this;
       const btn = form.querySelector('.form-submit');
